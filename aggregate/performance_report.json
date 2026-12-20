@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-19T05:20:24Z",
+    "generated_at": "2026-12-20T05:20:28Z",
     "model_name": "Model 4 (Ranger)",
     "model_version": "v3.0.17",
     "windows": [
@@ -35,9 +35,9 @@
     },
     "date_range": {
       "start": "2026-03-10",
-      "end": "2026-12-15"
+      "end": "2026-12-16"
     },
-    "n_days_verified": 281
+    "n_days_verified": 282
   },
   "summary": {
     "M_plus": {
@@ -47,7 +47,7 @@
       "lift": 0,
       "alert_rate": 0.0,
       "n_predictions_30d": 27,
-      "n_events_30d": 2
+      "n_events_30d": 1
     },
     "M5_plus": {
       "precision": 0,
@@ -139,8 +139,8 @@
         "confusion_matrix": {
           "hits": 0,
           "false_alarms": 0,
-          "misses": 2,
-          "true_negatives": 25
+          "misses": 1,
+          "true_negatives": 26
         },
         "metrics": {
           "precision": 0,
@@ -152,8 +152,8 @@
         },
         "totals": {
           "n_predictions": 27,
-          "n_events": 2,
-          "base_rate": 0.074074
+          "n_events": 1,
+          "base_rate": 0.037037
         }
       },
       "M5_plus": {
