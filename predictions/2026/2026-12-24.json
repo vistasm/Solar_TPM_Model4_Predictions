@@ -1,0 +1,16 @@
+{
+  "prediction_date": "2026-12-24",
+  "asof_date": "2026-12-23",
+  "target_date": "2026-12-24",
+  "model_name": "Model 4 (Ranger)",
+  "model_version": "v3.0.17",
+  "status": "FAILED",
+  "failure_reason": "NRT SHARP returned no records (tried @12h and @1d)",
+  "failure_time_utc": "2026-12-24T05:22:38.438116",
+  "prediction_window": {
+    "start": "2026-12-24T06:00:00Z",
+    "end": "2026-12-25T06:00:00Z",
+    "type": "Option C (rolling 06:00 UTC)"
+  },
+  "tiers": {}
+}
