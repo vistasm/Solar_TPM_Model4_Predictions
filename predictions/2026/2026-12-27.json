@@ -1,0 +1,356 @@
+{
+  "prediction_date": "2026-12-27",
+  "asof_date": "2026-12-26",
+  "target_date": "2026-12-27",
+  "status": "SUCCESS",
+  "prediction_window": {
+    "start": "2026-12-27T06:00:00Z",
+    "end": "2026-12-28T06:00:00Z",
+    "type": "Option C (rolling 06:00 UTC)"
+  },
+  "model_name": "Model 4 (Ranger)",
+  "model_version": "v3.0.17",
+  "model_training_date": "2026-12-01",
+  "data_source": "NRT",
+  "environment": {
+    "inference_code_hash": "git:aec5514",
+    "python_version": "3.12.3",
+    "step0_artifact_check": "PASSED"
+  },
+  "gap_repair_stats": {
+    "nrt_sharp_lookback_days": 30,
+    "nrt_sharp_rows_fetched": 338,
+    "nrt_sharp_net_new": 14,
+    "nrt_sharp_max_gap_days": 2,
+    "donki_lookback_days": 30,
+    "donki_flares_fetched": 8,
+    "donki_fetch_status": "OK",
+    "donki_endpoint": "https://ccmc.gsfc.nasa.gov/DONKI-API/get/FLR?startDate=2026-11-27&endDate=2026-12-27",
+    "donki_fetch_error": null,
+    "donki_net_new": 0,
+    "donki_query_time_utc": "2026-12-27T05:20:18.711182",
+    "donki_max_peakTime_seen_utc": "2026-12-12 00:35:00",
+    "donki_effective_lag_hours": 364.76,
+    "donki_max_gap_days": 389
+  },
+  "nrt_prefilter": {
+    "total_nrt_patches": 14,
+    "passed_filter": 14,
+    "rejected_filter": 0,
+    "filter_criteria": "R_VALUE_max > 0 OR USFLUX_mean >= 1e+20",
+    "noaa_numbered_scored": 3,
+    "non_noaa_scored": 11
+  },
+  "persistence_status": {
+    "strategy": "dynamic_best_available",
+    "donki_fetch_status": "OK",
+    "donki_endpoint": "https://ccmc.gsfc.nasa.gov/DONKI-API/get/FLR?startDate=2026-11-27&endDate=2026-12-27",
+    "donki_query_time_utc": "2026-12-27T05:20:18.711182",
+    "donki_max_peakTime_seen_utc": "2026-12-12 00:35:00",
+    "donki_effective_lag_hours": 364.76,
+    "effective_same_ar_coverage_hours": 0,
+    "lag_bucket": "DEGRADED",
+    "global_persistence": "DONKI_best_available",
+    "same_ar_persistence": "DONKI_best_available",
+    "same_ar_flares_found": {
+      "14594": 0,
+      "14596": 0,
+      "14597": 0
+    },
+    "actual_lag_hours_best": null,
+    "backtest_lag_guarantee_hours": 48
+  },
+  "tiers": {
+    "M_plus": {
+      "tier": "M+",
+      "threshold": 0.7858,
+      "threshold_strategy": "Fixed",
+      "global_alert": false,
+      "n_ar_alerts": 0,
+      "n_patches_scored": 14,
+      "max_probability": 0.1735,
+      "mean_probability": 0.0359,
+      "ar_alerts": [],
+      "all_probabilities": [
+        {
+          "noaa_ar": 14597,
+          "harpnum": 14309,
+          "probability": 0.1735,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14312,
+          "probability": 0.1159,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14316,
+          "probability": 0.0843,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14318,
+          "probability": 0.0618,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14310,
+          "probability": 0.0214,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14308,
+          "probability": 0.0157,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 14596,
+          "harpnum": 14306,
+          "probability": 0.0082,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14315,
+          "probability": 0.0048,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14311,
+          "probability": 0.0035,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14314,
+          "probability": 0.0033,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14313,
+          "probability": 0.003,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14307,
+          "probability": 0.0029,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 14594,
+          "harpnum": 14303,
+          "probability": 0.0026,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14319,
+          "probability": 0.0017,
+          "alert": 0
+        }
+      ]
+    },
+    "M5_plus": {
+      "tier": "M5+",
+      "threshold": 0.9925,
+      "threshold_strategy": "Fixed",
+      "global_alert": false,
+      "n_ar_alerts": 0,
+      "n_patches_scored": 14,
+      "max_probability": 0.1365,
+      "mean_probability": 0.032,
+      "ar_alerts": [],
+      "all_probabilities": [
+        {
+          "noaa_ar": 0,
+          "harpnum": 14316,
+          "probability": 0.1365,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 14597,
+          "harpnum": 14309,
+          "probability": 0.1225,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14312,
+          "probability": 0.0911,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14318,
+          "probability": 0.0857,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14310,
+          "probability": 0.0054,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14308,
+          "probability": 0.0032,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 14596,
+          "harpnum": 14306,
+          "probability": 0.0021,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14313,
+          "probability": 0.0004,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14307,
+          "probability": 0.0003,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14311,
+          "probability": 0.0002,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14315,
+          "probability": 0.0002,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 14594,
+          "harpnum": 14303,
+          "probability": 0.0001,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14314,
+          "probability": 0.0001,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14319,
+          "probability": 0.0001,
+          "alert": 0
+        }
+      ]
+    },
+    "X_plus": {
+      "tier": "X+",
+      "threshold": 0.9772,
+      "threshold_strategy": "Baseline",
+      "global_alert": false,
+      "n_ar_alerts": 0,
+      "n_patches_scored": 14,
+      "max_probability": 0.3828,
+      "mean_probability": 0.1758,
+      "ar_alerts": [],
+      "all_probabilities": [
+        {
+          "noaa_ar": 14597,
+          "harpnum": 14309,
+          "probability": 0.3828,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14316,
+          "probability": 0.3646,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14312,
+          "probability": 0.3402,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14318,
+          "probability": 0.2219,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14310,
+          "probability": 0.1697,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 14596,
+          "harpnum": 14306,
+          "probability": 0.164,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14308,
+          "probability": 0.1366,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14307,
+          "probability": 0.1157,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14311,
+          "probability": 0.1112,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14313,
+          "probability": 0.1068,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14315,
+          "probability": 0.1053,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14319,
+          "probability": 0.0846,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 0,
+          "harpnum": 14314,
+          "probability": 0.0816,
+          "alert": 0
+        },
+        {
+          "noaa_ar": 14594,
+          "harpnum": 14303,
+          "probability": 0.0766,
+          "alert": 0
+        }
+      ]
+    }
+  }
+}
